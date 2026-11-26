@@ -188,7 +188,6 @@ pip install --upgrade pycryptodome
 ---
 
 <div align="center">
-
-*サイバーセキュリティ教育と倫理的学習のために開発*
-
+  <sub><i>サイバーセキュリティ教育と倫理的学習のために開発</i></sub><br>
+  <sub>© 2026 <a href="https://github.com/JP-WHack">JP-WHack</a></sub>
 </div>
