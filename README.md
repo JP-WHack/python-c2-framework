@@ -1,6 +1,6 @@
 # python-c2-framework
 
-> AES-256 で暗号化された、クライアント・サーバー通信の学習ラボ。
+> AES-256 で暗号化した通信を、隔離環境で学ぶクライアント・サーバーの教材。
 
 `Python`&nbsp;&nbsp;`AES-256`&nbsp;&nbsp;`MIT`
 
